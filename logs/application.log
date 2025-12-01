@@ -1,0 +1,42 @@
+2025-12-01T15:51:32.530+01:00  INFO 20540 --- [tp8-monitoring] [main] c.e.t.Tp8MonitoringApplication           : Starting Tp8MonitoringApplication using Java 17.0.12 with PID 20540 (C:\Users\Admin\Downloads\tp8-monitoring\tp8-monitoring\target\classes started by Admin in C:\Users\Admin\Downloads\tp8-monitoring)
+2025-12-01T15:51:32.537+01:00  INFO 20540 --- [tp8-monitoring] [main] c.e.t.Tp8MonitoringApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-12-01T15:51:39.422+01:00  INFO 20540 --- [tp8-monitoring] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-01T15:51:39.484+01:00  INFO 20540 --- [tp8-monitoring] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-01T15:51:39.486+01:00  INFO 20540 --- [tp8-monitoring] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-01T15:51:39.730+01:00  INFO 20540 --- [tp8-monitoring] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-01T15:51:39.733+01:00  INFO 20540 --- [tp8-monitoring] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 7055 ms
+2025-12-01T15:51:43.818+01:00  INFO 20540 --- [tp8-monitoring] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoints beneath base path '/actuator'
+2025-12-01T15:51:43.896+01:00  INFO 20540 --- [tp8-monitoring] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-01T15:51:43.914+01:00  INFO 20540 --- [tp8-monitoring] [main] c.e.t.Tp8MonitoringApplication           : Started Tp8MonitoringApplication in 12.132 seconds (process running for 12.489)
+2025-12-01T15:51:44.025+01:00  INFO 20540 --- [tp8-monitoring] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-01T15:51:44.025+01:00  INFO 20540 --- [tp8-monitoring] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-01T15:51:44.026+01:00  INFO 20540 --- [tp8-monitoring] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-12-01T15:58:45.090+01:00  INFO 20540 --- [tp8-monitoring] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-01T15:58:45.295+01:00  INFO 20540 --- [tp8-monitoring] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-12-01T15:58:54.881+01:00  INFO 3552 --- [tp8-monitoring] [main] c.e.t.Tp8MonitoringApplication           : Starting Tp8MonitoringApplication using Java 17.0.12 with PID 3552 (C:\Users\Admin\Downloads\tp8-monitoring\tp8-monitoring\target\classes started by Admin in C:\Users\Admin\Downloads\tp8-monitoring)
+2025-12-01T15:58:54.883+01:00  INFO 3552 --- [tp8-monitoring] [main] c.e.t.Tp8MonitoringApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-12-01T15:58:56.454+01:00  INFO 3552 --- [tp8-monitoring] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-01T15:58:56.471+01:00  INFO 3552 --- [tp8-monitoring] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-01T15:58:56.471+01:00  INFO 3552 --- [tp8-monitoring] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-01T15:58:56.526+01:00  INFO 3552 --- [tp8-monitoring] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-01T15:58:56.527+01:00  INFO 3552 --- [tp8-monitoring] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1594 ms
+2025-12-01T15:58:57.562+01:00  INFO 3552 --- [tp8-monitoring] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoints beneath base path '/actuator'
+2025-12-01T15:58:57.677+01:00  INFO 3552 --- [tp8-monitoring] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-01T15:58:57.697+01:00  INFO 3552 --- [tp8-monitoring] [main] c.e.t.Tp8MonitoringApplication           : Started Tp8MonitoringApplication in 3.422 seconds (process running for 3.791)
+2025-12-01T16:10:01.959+01:00  INFO 3552 --- [tp8-monitoring] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-01T16:10:02.149+01:00  INFO 3552 --- [tp8-monitoring] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-12-01T16:10:06.335+01:00  INFO 19636 --- [tp8-monitoring] [main] c.e.t.Tp8MonitoringApplication           : Starting Tp8MonitoringApplication using Java 17.0.12 with PID 19636 (C:\Users\Admin\Downloads\tp8-monitoring\tp8-monitoring\target\classes started by Admin in C:\Users\Admin\Downloads\tp8-monitoring)
+2025-12-01T16:10:06.338+01:00  INFO 19636 --- [tp8-monitoring] [main] c.e.t.Tp8MonitoringApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-12-01T16:10:08.143+01:00  INFO 19636 --- [tp8-monitoring] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-01T16:10:08.238+01:00  INFO 19636 --- [tp8-monitoring] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-01T16:10:08.238+01:00  INFO 19636 --- [tp8-monitoring] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-01T16:10:08.571+01:00  INFO 19636 --- [tp8-monitoring] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-01T16:10:08.583+01:00  INFO 19636 --- [tp8-monitoring] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2172 ms
+2025-12-01T16:10:13.005+01:00  INFO 19636 --- [tp8-monitoring] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoints beneath base path '/actuator'
+2025-12-01T16:10:14.506+01:00  INFO 19636 --- [tp8-monitoring] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-01T16:10:14.639+01:00  INFO 19636 --- [tp8-monitoring] [main] c.e.t.Tp8MonitoringApplication           : Started Tp8MonitoringApplication in 8.869 seconds (process running for 9.279)
+2025-12-01T16:15:37.784+01:00  INFO 19636 --- [tp8-monitoring] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-01T16:15:37.795+01:00  INFO 19636 --- [tp8-monitoring] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-01T16:15:37.795+01:00  INFO 19636 --- [tp8-monitoring] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-12-01T16:33:04.950+01:00  INFO 19636 --- [tp8-monitoring] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-01T16:33:05.213+01:00  INFO 19636 --- [tp8-monitoring] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
